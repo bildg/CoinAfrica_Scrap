@@ -1,0 +1,9 @@
+# Environnement virtuel (ne jamais committer)
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo

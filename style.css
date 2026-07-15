@@ -1,0 +1,18 @@
+.stButton>button {
+    font-size: 14px;
+    height: 3em;
+    width: 20em;
+}
+
+.big-title {
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.subtitle {
+    font-size: 18px;
+    text-align: center;
+    color: #555555;
+}
+
